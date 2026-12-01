@@ -1,0 +1,17 @@
+{
+ "publish_at": "2026-12-08T10:00:00+05:30",
+ "type": "carousel",
+ "media": [
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-01.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-02.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-03.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-04.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-05.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-06.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-07.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-08/s-08.png"
+ ],
+ "caption": "Dhawneet built StudySova, an AI study planner for college. You upload your syllabus as a PDF, DOCX or plain text, and it finds every unit, assignment, quiz and exam date, then builds your semester calendar with study blocks and daily missions. It is free for 2 syllabus uploads, and he is asking students to try it and tell him what breaks.\n\nTry it: https://studysova.com/\nBuilder: https://github.com/dhawneetg\n\nSend this to the friend who finds out about the exam from the WhatsApp group.\n\n#studyplanner #ai #collegestudents #buildinpublic #webdevelopment #semester #studentlife #notyourcollege",
+ "by": "nyc-build-posts",
+ "queued_at": "2026-12-01T12:59+05:30"
+}
