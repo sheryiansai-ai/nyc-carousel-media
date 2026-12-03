@@ -1,0 +1,17 @@
+{
+ "publish_at": "2026-12-10T10:00:00+05:30",
+ "type": "carousel",
+ "media": [
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-01.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-02.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-03.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-04.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-05.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-06.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-07.png",
+  "https://raw.githubusercontent.com/sheryiansai-ai/nyc-carousel-media/codex-images/build-2026-12-10/s-08.png"
+ ],
+ "caption": "Bipin from the NYC community built BageBook, a private digital diary for thoughts, stories, poems and scripts. It saves your entries in the browser first, syncs them when you are back online, can lock them with encryption, and lets you type in Hinglish to write in Hindi.\n\nTry it: https://bagebook.space/\nRead what others published: https://bagebook.space/discover\n\nSave this for the day you build your first app that keeps a secret.\n\n#webdevelopment #reactjs #firebase #buildinpublic #codinglife #engineeringstudents #studentprojects #notyourcollege",
+ "by": "nyc-build-posts",
+ "queued_at": "2026-12-03T13:41+05:30"
+}
