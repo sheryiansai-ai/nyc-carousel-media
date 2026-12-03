@@ -6,14 +6,15 @@ Times are IST. This page changes only when the queue changes.
 
 | When | Type | First line | Note |
 |---|---|---|---|
-| 2026-12-03 10:00 | carousel | Bilal built Credora, a loan pre-screening app. You enter your income,  |  |
 | 2026-12-05 10:00 | carousel | Subhransu built MUXARO, a private workspace with 38 PDF tools, 14 vide |  |
 | 2026-12-08 10:00 | carousel | Dhawneet built StudySova, an AI study planner for college. You upload  |  |
+| 2026-12-10 10:00 | carousel | Bipin from the NYC community built BageBook, a private digital diary f |  |
 
 ## Published
 
 | When | Type | First line | Link |
 |---|---|---|---|
+| 2026-12-03 10:00 | carousel | Bilal built Credora, a loan pre-screening app. You enter your income,  | https://www.instagram.com/p/Dge3ttLjgif/ |
 | 2026-12-01 10:00 | carousel | Nitish built an autonomous coding agent. You give it one problem state | https://www.instagram.com/p/DgZvUyaDei-/ |
 | 2026-11-28 10:00 | carousel | Abinash built Scorched: sign in with Google and it turns up to 200 of  | https://www.instagram.com/p/DgSV7wFERk1/ |
 | 2026-11-26 20:16 | story |  | https://www.instagram.com/stories/notyourcollege/4039230349664409662 |
