@@ -6,9 +6,6 @@ Times are IST. This page changes only when the queue changes.
 
 | When | Type | First line | Note |
 |---|---|---|---|
-| 2026-12-05 10:00 | carousel | Subhransu built MUXARO, a private workspace with 38 PDF tools, 14 vide |  |
-| 2026-12-08 10:00 | carousel | Dhawneet built StudySova, an AI study planner for college. You upload  |  |
-| 2026-12-10 10:00 | carousel | Bipin from the NYC community built BageBook, a private digital diary f |  |
 
 ## Published
 
